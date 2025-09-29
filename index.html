@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- adding bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- adding bootstrap icons  -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      integrity="sha384-tViUnnbYAV00FLIhhi3v/dWt3Jxw4gZQcNoSCxCIFNJVCx7/D55/wXsrNIRANwdD"
+      crossorigin="anonymous"
+    />
+    <!-- adding Google font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- adding css styles -->
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="shortcut icon"
+      href="images/favicon (1).ico"
+      type="image/x-icon"
+    />
+    <title>Responsive Company Website with bootstrap5</title>
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img
+            src="images/brandlogo.svg"
+            alt="Logo"
+            width="30"
+            height="24"
+            class="d-inline-block align-text-top"
+          />
+          CreaBrand
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          title="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Portfolio</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="bg-primary d-flex align-items-center text-white pt-3 mt-5">
+      <div class="container-fluid">
+        <div class="row align-items-center">
+          <div class="col-md-5">
+            <h1 class="header-title">
+              Discover <br />What We Can <br />Achieve Together
+            </h1>
+            <p>
+              Join us on a journey of innovation and success. we're committed to
+              delivery solutions that elevate our business and turn vision into
+              reality
+            </p>
+            <div class="d-flex gap-3 mb-3">
+              <button class="btn yellow">Discover More</button>
+              <button class="btn green">Get Started</button>
+            </div>
+          </div>
+          <div class="col-md-7">
+            <img src="images/Header.png" class="img-fluid" alt="Header Image" />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Client -->
+    <section id="clients" class="bg-light py-5">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-center gap-2">
+          <img
+            class="client-img img-fluid"
+            src="images/Logo1.png"
+            alt="client1"
+          />
+          <img
+            class="client-img img-fluid"
+            src="images/Logo2.png"
+            alt="client2"
+          />
+          <img
+            class="client-img img-fluid"
+            src="images/Logo3.png"
+            alt="client3"
+          />
+          <img
+            class="client-img img-fluid"
+            src="images/Logo4.png"
+            alt="client4"
+          />
+          <img
+            class="client-img img-fluid"
+            src="images/Logo7.png"
+            alt="client5"
+          />
+          <img
+            class="client-img img-fluid"
+            src="images/Logo6.png"
+            alt="client6"
+          />
+          <img
+            class="client-img img-fluid"
+            src="images/Logo5.png"
+            alt="client7"
+          />
+        </div>
+
+        <!-- Services -->
+        <section id="services" class="py-5">
+          <div class="container">
+            <h2 class="title text-center">Solutions We Offer</h2>
+            <div class="row text-center">
+              <div class="col-lg-3 col-sm-6 my-2">
+                <div class="card card-service yellow py4">
+                  <div class="card-body">
+                    <i class="bi bi-laptop display-5"></i>
+                    <h5 class="card-title mt-3">Web Development</h5>
+                    <p class="card-text">Crafting sleek and powerful Website</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-3 col-sm-6 my-2">
+                <div class="card card-service yellow py4">
+                  <div class="card-body">
+                    <i class="bi bi-phone display-5"></i>
+                    <h5 class="card-title mt-3">Mobile Apps</h5>
+                    <p class="card-text">
+                      Building apps that brings ideas to life
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-3 col-sm-6 my-2">
+                <div class="card card-service yellow py4">
+                  <div class="card-body">
+                    <i class="bi bi-gear display-5"></i>
+                    <h5 class="card-title mt-3">Tech Support</h5>
+                    <p class="card-text">
+                      Keeping your systems running smoothly
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-3 col-sm-6 my-2">
+                <div class="card card-service yellow py4">
+                  <div class="card-body">
+                    <i class="bi bi-graph-up display-5"></i>
+                    <h5 class="card-title mt-3">Seo Services</h5>
+                    <p class="card-text">
+                      Optimize website to rank higher on search engines
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <img
+              src="images/About3.jpg"
+              alt="about imgage"
+              class="img-fluid tall"
+            />
+          </div>
+          <div class="col-md-6 p-4">
+            <h2 class="title">
+              Discover Our journey <br />
+              Innovating Today for a Better Tomorrow
+            </h2>
+            <p>
+              At our core, we are innovators, creators and problem-solvers. With
+              a passion for excellence, we blend creativity and technology to
+              deliver solutions that push the boundries of what's possible.
+            </p>
+            <p>
+              Every project we undertake is a step towards shaping a better
+              future for our clients and their communities
+            </p>
+            <div class="row text-center my-4">
+              <div class="col-sm-4 my-2">
+                <div class="card py-4 yellow">
+                  <h3>150+</h3>
+                  <p>Trusted<br />Partners</p>
+                </div>
+              </div>
+              <div class="col-sm-4 my-2">
+                <div class="card py-4 yellow">
+                  <h3>300+</h3>
+                  <p>Accomplished<br />Goals</p>
+                </div>
+              </div>
+              <div class="col-sm-4 my-2">
+                <div class="card py-4 yellow">
+                  <h3>10+</h3>
+                  <p>Years of<br />Experience</p>
+                </div>
+              </div>
+            </div>
+            <button class="btn btn-dark btn-about">Learn More</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+
+    <section id="portfolio" class="green py-5">
+      <div class="container">
+        <h2 class="title text-center">Latest Showcase</h2>
+        <div class="row text-center">
+          <div class="col-lg-4 col-sm-6 my-2">
+            <div class="card portfolio-card">
+              <img
+                src="images/project2j.jpeg"
+                class="portfolio-img"
+                alt="Portfolio 2"
+              />
+              <div class="portfolio-descriptioin">
+                <h5 class="card-title">Dynamic Project</h5>
+                <p>
+                  Transforming ideas into reality with dynamic, user-centric
+                  solutions
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-sm-6 my-2">
+            <div class="card portfolio-card">
+              <img
+                src="images/project1.jpeg"
+                class="portfolio-img"
+                alt="Portfolio 1"
+              />
+              <div class="portfolio-descriptioin">
+                <h5 class="card-title">Creative Project</h5>
+                <p>
+                  Where creativity meets technology, resulting in remarkable
+                  outcomes
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-sm-6 my-2">
+            <div class="card portfolio-card">
+              <img
+                src="images/project3.jpeg"
+                class="portfolio-img"
+                alt="Portfolio 3"
+              />
+              <div class="portfolio-descriptioin">
+                <h5 class="card-title">Innovative Project</h5>
+                <p>Crafting exceptional experience through innovative design</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- faq -->
+
+    <section id="faq" class="py-5">
+      <div class="container">
+        <h2 class="title text-center">frequently Asked Questions</h2>
+        <div class="accordion accordion-flush" id="accordionFAQ">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq1"
+                aria-expanded="false"
+                aria-controls="flush-collapseOne"
+              >
+                How does our service benefit your bussiness?
+              </button>
+            </h2>
+            <div
+              id="faq1"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionFAQ"
+            >
+              <div class="accordion-body">
+                Our service enhances efficiency, boosts productivity, and drives
+                growth by providing tailored solutions that meet your unique
+                business needs.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq2"
+                aria-expanded="false"
+                aria-controls="flush-collapseOne"
+              >
+                What industries do we specialize in?
+              </button>
+            </h2>
+            <div
+              id="faq2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionFAQ"
+            >
+              <div class="accordion-body">
+                We specialize in a wide range of industries including
+                technology, healthcare, finance, retail, and more. Our diverse
+                expertise allows us to cater to various business needs
+                effectively.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq3"
+                aria-expanded="false"
+                aria-controls="flush-collapseOne"
+              >
+                What is our approach to customer support?
+              </button>
+            </h2>
+            <div
+              id="faq3"
+              class="accordion-collapse collapse"
+              data-bs-parent="#accordionFAQ"
+            >
+              <div class="accordion-body">
+                We prioritize customer satisfaction by offering 24/7 support,
+                personalized assistance, and proactive communication to ensure
+                that our clients receive the help they need when they need it.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+      <p class="mb-0">&copy; 2024 CreaBrand. All rights reserved.</p>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
